@@ -1,7 +1,398 @@
-# Assignment Questions 17
+# 06 · Stack and queue: questions (assignments 15–17)
 
-<aside>
-💡 **Question 1**
+Practice problems; no solutions yet.
+
+## Assignment 15
+
+### Question 1
+
+Given an array **arr[ ]** of size **N** having elements, the task is to find the next greater element for each element of the array in order of their appearance in the array.Next greater element of an element in the array is the nearest element on the right which is greater than the current element.If there does not exist next greater of current element, then next greater element for current element is -1. For example, next greater of the last element is always -1.
+
+**Example 1:**
+
+```
+Input:
+N = 4, arr[] = [1 3 2 4]
+Output:
+3 4 4 -1
+Explanation:
+In the array, the next larger element
+to 1 is 3 , 3 is 4 , 2 is 4 and for 4 ?
+since it doesn't exist, it is -1.
+
+```
+
+**Example 2:**
+
+```
+Input:
+N = 5, arr[] [6 8 0 1 3]
+Output:
+8 -1 1 3 -1
+Explanation:
+In the array, the next larger element to
+6 is 8, for 8 there is no larger elements
+hence it is -1, for 0 it is 1 , for 1 it
+is 3 and then for 3 there is no larger
+element on right and hence -1.
+```
+
+### Question 2
+
+Given an array **a** of integers of length **n**, find the nearest smaller number for every element such that the smaller element is on left side.If no small element present on the left print -1.
+
+**Example 1:**
+
+```
+Input: n = 3
+a = {1, 6, 2}
+Output: -1 1 1
+Explaination: There is no number at the
+left of 1. Smaller number than 6 and 2 is 1.
+```
+
+**Example 2:**
+
+```
+Input: n = 6
+a = {1, 5, 0, 3, 4, 5}
+Output: -1 1 -1 0 3 4
+Explaination: Upto 3 it is easy to see
+the smaller numbers. But for 4 the smaller
+numbers are 1, 0 and 3. But among them 3
+is closest. Similary for 5 it is 4.
+```
+
+### Question 3
+
+Implement a Stack using two queues **q1** and **q2**.
+
+**Example 1:**
+
+```
+Input:
+push(2)
+push(3)
+pop()
+push(4)
+pop()
+Output:3 4
+Explanation:
+push(2) the stack will be {2}
+push(3) the stack will be {2 3}
+pop()   poped element will be 3 the
+        stack will be {2}
+push(4) the stack will be {2 4}
+pop()   poped element will be 4
+
+```
+
+**Example 2:**
+
+```
+Input:
+push(2)
+pop()
+pop()
+push(3)
+Output:2 -1
+```
+
+### Question 4
+
+You are given a stack **St**. You have to reverse the stack using recursion.
+
+**Example 1:**
+
+```
+Input:St = {3,2,1,7,6}
+Output:{6,7,1,2,3}
+```
+
+**Example 2:**
+
+```
+Input:St = {4,3,9,6}
+Output:{6,9,3,4}
+```
+
+### Question 5
+
+You are given a string **S**, the task is to reverse the string using stack.
+
+**Example 1:**
+
+```
+Input: S="GeeksforGeeks"
+Output: skeeGrofskeeG
+```
+
+### Question 6
+
+Given string **S** representing a postfix expression, the task is to evaluate the expression and find the final value. Operators will only include the basic arithmetic operators like ***, /, + and -**.
+
+**Example 1:**
+
+```
+Input: S = "231*+9-"
+Output: -4
+Explanation:
+After solving the given expression,
+we have -4 as result.
+
+```
+
+**Example 2:**
+
+```
+Input: S = "123+*8-"
+Output: -3
+Explanation:
+After solving the given postfix
+expression, we have -3 as result.
+```
+
+### Question 7
+
+Design a stack that supports push, pop, top, and retrieving the minimum element in constant time.
+
+Implement the `MinStack` class:
+
+- `MinStack()` initializes the stack object.
+- `void push(int val)` pushes the element `val` onto the stack.
+- `void pop()` removes the element on the top of the stack.
+- `int top()` gets the top element of the stack.
+- `int getMin()` retrieves the minimum element in the stack.
+
+You must implement a solution with `O(1)` time complexity for each function.
+
+**Example 1:**
+
+```
+Input
+["MinStack","push","push","push","getMin","pop","top","getMin"]
+[[],[-2],[0],[-3],[],[],[],[]]
+
+Output
+[null,null,null,null,-3,null,0,-2]
+
+Explanation
+MinStack minStack = new MinStack();
+minStack.push(-2);
+minStack.push(0);
+minStack.push(-3);
+minStack.getMin(); // return -3
+minStack.pop();
+minStack.top();    // return 0
+minStack.getMin(); // return -2
+```
+
+### Question 8
+
+Given `n` non-negative integers representing an elevation map where the width of each bar is `1`, compute how much water it can trap after raining.
+
+**Example 1:**
+
+![diagram](https://assets.leetcode.com/uploads/2018/10/22/rainwatertrap.png)
+
+```
+Input: height = [0,1,0,2,1,0,1,3,2,1,2,1]
+Output: 6
+Explanation: The above elevation map (black section) is represented by array [0,1,0,2,1,0,1,3,2,1,2,1]. In this case, 6 units of rain water (blue section) are being trapped.
+
+```
+
+**Example 2:**
+
+```
+Input: height = [4,2,0,3,2,5]
+Output: 9
+```
+
+## Assignment 16
+
+### Question 1
+
+Given an array, for each element find the value of the nearest element to the right which is having a frequency greater than that of the current element. If there does not exist an answer for a position, then make the value ‘-1’.
+
+**Examples:**
+
+```
+Input: a[] = [1, 1, 2, 3, 4, 2, 1]
+Output : [-1, -1, 1, 2, 2, 1, -1]
+
+Explanation:
+Given array a[] = [1, 1, 2, 3, 4, 2, 1]
+Frequency of each element is: 3, 3, 2, 1, 1, 2, 3
+
+Lets calls Next Greater Frequency element as NGF
+1. For element a[0] = 1 which has a frequency = 3,
+   As it has frequency of 3 and no other next element
+   has frequency more than 3 so  '-1'
+2. For element a[1] = 1 it will be -1 same logic
+   like a[0]
+3. For element a[2] = 2 which has frequency = 2,
+   NGF element is 1 at position = 6  with frequency
+   of 3 > 2
+4. For element a[3] = 3 which has frequency = 1,
+   NGF element is 2 at position = 5 with frequency
+   of 2 > 1
+5. For element a[4] = 4 which has frequency = 1,
+   NGF element is 2 at position = 5 with frequency
+   of 2 > 1
+6. For element a[5] = 2 which has frequency = 2,
+   NGF element is 1 at position = 6 with frequency
+   of 3 > 2
+7. For element a[6] = 1 there is no element to its
+   right, hence -1
+```
+
+```
+Input : a[] = [1, 1, 1, 2, 2, 2, 2, 11, 3, 3]
+Output : [2, 2, 2, -1, -1, -1, -1, 3, -1, -1]
+```
+
+### Question 2
+
+Given a stack of integers, sort it in ascending order using another temporary stack.
+
+**Examples:**
+
+```
+Input : [34, 3, 31, 98, 92, 23]
+Output : [3, 23, 31, 34, 92, 98]
+
+Input : [3, 5, 1, 4, 2, 8]
+Output : [1, 2, 3, 4, 5, 8]
+```
+
+### Question 3
+
+Given a stack with **push()**, **pop()**, and **empty()** operations, The task is to delete the **middle** element ****of it without using any additional data structure.
+
+Input  : Stack[] = [1, 2, 3, 4, 5]
+
+Output : Stack[] = [1, 2, 4, 5]
+
+Input  : Stack[] = [1, 2, 3, 4, 5, 6]
+
+Output : Stack[] = [1, 2, 4, 5, 6]
+
+### Question 4
+
+Given a Queue consisting of first **n** natural numbers (in random order). The task is to check whether the given Queue elements can be arranged in increasing order in another Queue using a stack. The operation allowed are:
+
+1. Push and pop elements from the stack
+2. Pop (Or Dequeue) from the given Queue.
+3. Push (Or Enqueue) in the another Queue.
+
+**Examples :**
+
+Input : Queue[] = { 5, 1, 2, 3, 4 }
+
+Output : Yes
+
+Pop the first element of the given Queue
+
+i.e 5. Push 5 into the stack.
+
+Now, pop all the elements of the given Queue and push them to second Queue.
+
+Now, pop element 5 in the stack and push it to the second Queue.
+
+Input : Queue[] = { 5, 1, 2, 6, 3, 4 }
+
+Output : No
+
+Push 5 to stack.
+
+Pop 1, 2 from given Queue and push it to another Queue.
+
+Pop 6 from given Queue and push to stack.
+
+Pop 3, 4 from given Queue and push to second Queue.
+
+Now, from using any of above operation, we cannot push 5 into the second Queue because it is below the 6 in the stack.
+
+### Question 5
+
+Given a number , write a program to reverse this number using stack.
+
+**Examples:**
+
+```
+Input : 365
+Output : 563
+
+Input : 6899
+Output : 9986
+```
+
+### Question 6
+
+Given an integer k and a **[queue](https://www.geeksforgeeks.org/queue-data-structure/)** of integers, The task is to reverse the order of the first **k** elements of the queue, leaving the other elements in the same relative order.
+
+Only following standard operations are allowed on queue.
+
+- **enqueue(x) :** Add an item x to rear of queue
+- **dequeue() :** Remove an item from front of queue
+- **size() :** Returns number of elements in queue.
+- **front() :** Finds front item.
+
+### Question 7
+
+Given a sequence of n strings, the task is to check if any two similar words come together and then destroy each other then print the number of words left in the sequence after this pairwise destruction.
+
+**Examples:**
+
+Input : ab aa aa bcd ab
+
+Output : 3
+
+*As aa, aa destroys each other so,*
+
+*ab bcd ab is the new sequence.*
+
+Input :  tom jerry jerry tom
+
+Output : 0
+
+*As first both jerry will destroy each other.*
+
+*Then sequence will be tom, tom they will also destroy*
+
+*each other. So, the final sequence doesn’t contain any*
+
+*word.*
+
+### Question 8
+
+Given an array of integers, the task is to find the maximum absolute difference between the nearest left and the right smaller element of every element in the array.
+
+**Note:** If there is no smaller element on right side or left side of any element then we take zero as the smaller element. For example for the leftmost element, the nearest smaller element on the left side is considered as 0. Similarly, for rightmost elements, the smaller element on the right side is considered as 0.
+
+**Examples:**
+
+```
+Input : arr[] = {2, 1, 8}
+Output : 1
+Left smaller  LS[] {0, 0, 1}
+Right smaller RS[] {1, 0, 0}
+Maximum Diff of abs(LS[i] - RS[i]) = 1
+
+Input  : arr[] = {2, 4, 8, 7, 7, 9, 3}
+Output : 4
+Left smaller   LS[] = {0, 2, 4, 4, 4, 7, 2}
+Right smaller  RS[] = {0, 3, 7, 3, 3, 3, 0}
+Maximum Diff of abs(LS[i] - RS[i]) = 7 - 3 = 4
+
+Input : arr[] = {5, 1, 9, 2, 5, 1, 7}
+Output : 1
+```
+
+## Assignment 17
+
+### Question 1
 
 Given a string `s`, *find the first non-repeating character in it and return its index*. If it does not exist, return `-1`.
 
@@ -28,10 +419,7 @@ Input: s = "aabb"
 Output: -1
 ```
 
-</aside>
-
-<aside>
-💡 **Question 2**
+### Question 2
 
 Given a **circular integer array** `nums` of length `n`, return *the maximum possible sum of a non-empty **subarray** of* `nums`.
 
@@ -65,10 +453,7 @@ Output: -2
 Explanation: Subarray [-2] has maximum sum -2.
 ```
 
-</aside>
-
-<aside>
-💡 **Question 3**
+### Question 3
 
 The school cafeteria offers circular and square sandwiches at lunch break, referred to by numbers `0` and `1` respectively. All students stand in a queue. Each student either prefers square or circular sandwiches.
 
@@ -106,10 +491,7 @@ Input: students = [1,1,1,0,0,1], sandwiches = [1,0,0,0,1,1]
 Output: 3
 ```
 
-</aside>
-
-<aside>
-💡 **Question 4**
+### Question 4
 
 You have a `RecentCounter` class which counts the number of recent requests within a certain time frame.
 
@@ -137,10 +519,7 @@ recentCounter.ping(3001);  // requests = [1,100,3001], range is [1,3001], return
 recentCounter.ping(3002);  // requests = [1,100,3001,3002], range is [2,3002], return 3
 ```
 
-</aside>
-
-<aside>
-💡 **Question 5**
+### Question 5
 
 There are `n` friends that are playing a game. The friends are sitting in a circle and are numbered from `1` to `n` in **clockwise order**. More formally, moving clockwise from the `ith` friend brings you to the `(i+1)th` friend for `1 <= i < n`, and moving clockwise from the `nth` friend brings you to the `1st` friend.
 
@@ -156,7 +535,7 @@ Given the number of friends, `n`, and an integer `k`, return *the winner of t
 
 **Example 1:**
 
-!https://assets.leetcode.com/uploads/2021/03/25/ic234-q2-ex11.png
+![diagram](https://assets.leetcode.com/uploads/2021/03/25/ic234-q2-ex11.png)
 
 ```
 Input: n = 5, k = 2
@@ -181,10 +560,7 @@ Output: 1
 Explanation: The friends leave in this order: 5, 4, 6, 2, 3. The winner is friend 1.
 ```
 
-</aside>
-
-<aside>
-💡 **Question 6**
+### Question 6
 
 You are given an integer array `deck`. There is a deck of cards where every card has a unique integer. The integer on the `ith` card is `deck[i]`.
 
@@ -226,10 +602,7 @@ Input: deck = [1,1000]
 Output: [1,1000]
 ```
 
-</aside>
-
-<aside>
-💡 **Question 7**
+### Question 7
 
 Design a queue that supports `push` and `pop` operations in the front, middle, and back.
 
@@ -270,10 +643,7 @@ q.popBack();      // return 2 -> []
 q.popFront();     // return -1 -> [] (The queue is empty)
 ```
 
-</aside>
-
-<aside>
-💡 **Question 8**
+### Question 8
 
 For a stream of integers, implement a data structure that checks if the last `k` integers parsed in the stream are **equal** to `value`.
 
@@ -300,5 +670,3 @@ dataStream.consec(4); // The 3 integers parsed are all equal to value, so return
 dataStream.consec(3); // The last k integers parsed in the stream are [4,4,3].
                       // Since 3 is not equal to value, it returns False.
 ```
-
-</aside>

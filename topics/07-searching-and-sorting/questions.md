@@ -1,7 +1,10 @@
-# Assignment Questions 18
+# 07 · Searching and sorting: questions
 
-<aside>
-💡 1. **Merge Intervals**
+Practice problems; no solutions yet.
+
+## Assignment 18
+
+### 1. Merge Intervals
 
 Given an array of `intervals` where `intervals[i] = [starti, endi]`, merge all overlapping intervals, and return *an array of the non-overlapping intervals that cover all the intervals in the input*.
 
@@ -28,10 +31,8 @@ Explanation: Intervals [1,4] and [4,5] are considered overlapping.
 - `1 <= intervals.length <= 10000`
 - `intervals[i].length == 2`
 - `0 <= starti <= endi <= 10000`
-</aside>
 
-<aside>
-💡 2. **Sort Colors**
+### 2. Sort Colors
 
 Given an array `nums` with `n` objects colored red, white, or blue, sort them **[in-place](https://en.wikipedia.org/wiki/In-place_algorithm)** so that objects of the same color are adjacent, with the colors in the order red, white, and blue.
 
@@ -60,10 +61,8 @@ Output: [0,1,2]
 - `n == nums.length`
 - `1 <= n <= 300`
 - `nums[i]` is either `0`, `1`, or `2`.
-</aside>
 
-<aside>
-💡 3. **First Bad Version Solution**
+### 3. First Bad Version Solution
 
 You are a product manager and currently leading a team to develop a new product. Unfortunately, the latest version of your product fails the quality check. Since each version is developed based on the previous version, all the versions after a bad version are also bad.
 
@@ -95,10 +94,8 @@ Output: 1
 **Constraints:**
 
 - `1 <= bad <= n <= 2^31 - 1`
-</aside>
 
-<aside>
-💡 4. **Maximum Gap**
+### 4. Maximum Gap
 
 Given an integer array `nums`, return *the maximum difference between two successive elements in its sorted form*. If the array contains less than two elements, return `0`.
 
@@ -126,10 +123,8 @@ Explanation: The array contains less than 2 elements, therefore return 0.
 
 - `1 <= nums.length <= 10^5`
 - `0 <= nums[i] <= 10^9`
-</aside>
 
-<aside>
-💡 5. **Contains Duplicate**
+### 5. Contains Duplicate
 
 Given an integer array `nums`, return `true` if any value appears **at least twice** in the array, and return `false` if every element is distinct.
 
@@ -161,10 +156,8 @@ Output: true
 
 - `1 <= nums.length <= 10^5`
 - `109 <= nums[i] <= 10^9`
-</aside>
 
-<aside>
-💡 6. **Minimum Number of Arrows to Burst Balloons**
+### 6. Minimum Number of Arrows to Burst Balloons
 
 There are some spherical balloons taped onto a flat wall that represents the XY-plane. The balloons are represented as a 2D integer array `points` where `points[i] = [xstart, xend]` denotes a balloon whose **horizontal diameter** stretches between `xstart` and `xend`. You do not know the exact y-coordinates of the balloons.
 
@@ -208,10 +201,8 @@ Explanation: The balloons can be burst by 2 arrows:
 - `1 <= points.length <= 10^5`
 - `points[i].length == 2`
 - `231 <= xstart < xend <= 2^31 - 1`
-</aside>
 
-<aside>
-💡 7. **Longest Increasing Subsequence**
+### 7. Longest Increasing Subsequence
 
 Given an integer array `nums`, return *the length of the longest **strictly increasing***
 
@@ -248,10 +239,8 @@ Output: 1
 
 - `1 <= nums.length <= 2500`
 - `-10^4 <= nums[i] <= 10^4`
-</aside>
 
-<aside>
-💡 8. **132 Pattern**
+### 8. 132 Pattern
 
 Given an array of `n` integers `nums`, a **132 pattern** is a subsequence of three integers `nums[i]`, `nums[j]` and `nums[k]` such that `i < j < k` and `nums[i] < nums[k] < nums[j]`.
 
@@ -290,11 +279,9 @@ Explanation: There are three 132 patterns in the sequence: [-1, 3, 2], [-1, 3, 0
 - `1 <= n <= 2 * 10^5`
 - `-10^9 <= nums[i] <= 10^9`
 
-</aside>
-# Assignment Questions 19
+## Assignment 19
 
-<aside>
-💡 1. **Merge k Sorted Lists**
+### 1. Merge k Sorted Lists
 
 You are given an array of `k` linked-lists `lists`, each linked-list is sorted in ascending order.
 
@@ -340,10 +327,8 @@ Output: []
 - `-10000 <= lists[i][j] <= 10000`
 - `lists[i]` is sorted in **ascending order**.
 - The sum of `lists[i].length` will not exceed `10000`.
-</aside>
 
-<aside>
-💡 2. **Count of Smaller Numbers After Self**
+### 2. Count of Smaller Numbers After Self
 
 Given an integer array `nums`, return *an integer array* `counts` *where* `counts[i]` *is the number of smaller elements to the right of* `nums[i]`.
 
@@ -380,10 +365,8 @@ Output: [0,0]
 
 - `1 <= nums.length <= 100000`
 - `-10000 <= nums[i] <= 10000`
-</aside>
 
-<aside>
-💡 3. **Sort an Array**
+### 3. Sort an Array
 
 Given an array of integers `nums`, sort the array in ascending order and return it.
 
@@ -411,10 +394,8 @@ Explanation: Note that the values of nums are not necessairly unique.
 
 - `1 <= nums.length <= 5 * 10000`
 - `-5 * 104 <= nums[i] <= 5 * 10000`
-</aside>
 
-<aside>
-💡 4. **Move all zeroes to end of array**
+### 4. Move all zeroes to end of array
 
 Given an array of random numbers, Push all the zero’s of a given array to the end of the array. For example, if the given arrays is {1, 9, 8, 4, 0, 0, 2, 7, 0, 6, 0}, it should be changed to {1, 9, 8, 4, 2, 7, 6, 0, 0, 0, 0}. The order of all other elements should be same. Expected time complexity is O(n) and extra space is O(1).
 
@@ -428,40 +409,37 @@ Input : arr[]  = {1, 2, 0, 0, 0, 3, 6};
 Output : arr[] = {1, 2, 3, 6, 0, 0, 0};
 ```
 
-</aside>
-
-<aside>
-💡 5. **Rearrange array in alternating positive & negative items with O(1) extra space**
+### 5. Rearrange array in alternating positive & negative items with O(1) extra space
 
 Given an **array of positive** and **negative numbers**, arrange them in an **alternate** fashion such that every positive number is followed by a negative and vice-versa maintaining the **order of appearance**. The number of positive and negative numbers need not be equal. If there are more positive numbers they appear at the end of the array. If there are more negative numbers, they too appear at the end of the array.
 
 **Examples:**
 
 > Input:  arr[] = {1, 2, 3, -4, -1, 4}
+
 Output: arr[] = {-4, 1, -1, 2, 3, 4}
 
 Input:  arr[] = {-5, -2, 5, 2, 4, 7, 1, 8, 0, -8}
-Output: arr[] = {-5, 5, -2, 2, -8, 4, 7, 1, 8, 0}
-> 
-</aside>
 
-<aside>
-💡 **6. Merge two sorted arrays**
+Output: arr[] = {-5, 5, -2, 2, -8, 4, 7, 1, 8, 0}
+>
+
+### 6. Merge two sorted arrays
 
 Given two sorted arrays, the task is to merge them in a sorted manner.
 
 **Examples:**
 
-> Input: arr1[] = { 1, 3, 4, 5}, arr2[] = {2, 4, 6, 8} 
+> Input: arr1[] = { 1, 3, 4, 5}, arr2[] = {2, 4, 6, 8}
+
 Output: arr3[] = {1, 2, 3, 4, 4, 5, 6, 8}
 
 Input: arr1[] = { 5, 8, 9}, arr2[] = {4, 7, 8}
-Output: arr3[] = {4, 5, 7, 8, 8, 9}
-> 
-</aside>
 
-<aside>
-💡 7. **Intersection of Two Arrays**
+Output: arr3[] = {4, 5, 7, 8, 8, 9}
+>
+
+### 7. Intersection of Two Arrays
 
 Given two integer arrays `nums1` and `nums2`, return *an array of their intersection*. Each element in the result must be **unique** and you may return the result in **any order**.
 
@@ -486,10 +464,8 @@ Explanation: [4,9] is also accepted.
 
 - `1 <= nums1.length, nums2.length <= 1000`
 - `0 <= nums1[i], nums2[i] <= 1000`
-</aside>
 
-<aside>
-💡 8. **Intersection of Two Arrays II**
+### 8. Intersection of Two Arrays II
 
 Given two integer arrays `nums1` and `nums2`, return *an array of their intersection*. Each element in the result must appear as many times as it shows in both arrays and you may return the result in **any order**.
 
@@ -514,11 +490,10 @@ Explanation: [9,4] is also accepted.
 
 - `1 <= nums1.length, nums2.length <= 1000`
 - `0 <= nums1[i], nums2[i] <= 1000`
-</aside>
-# Assignment Questions 11
 
-<aside>
-💡 **Question 1**
+## Assignment 11
+
+### Question 1
 
 Given a non-negative integer `x`, return *the square root of* `x` *rounded down to the nearest integer*. The returned integer should be **non-negative** as well.
 
@@ -543,10 +518,7 @@ Output: 2
 Explanation: The square root of 8 is 2.82842..., and since we round it down to the nearest integer, 2 is returned.
 ```
 
-</aside>
-
-<aside>
-💡 **Question 2**
+### Question 2
 
 A peak element is an element that is strictly greater than its neighbors.
 
@@ -572,12 +544,7 @@ Output: 5
 Explanation: Your function can return either index number 1 where the peak element is 2, or index number 5 where the peak element is 6.
 ```
 
-</aside>
-
-<aside>
-💡 **Question 3**
-
-****
+### Question 3
 
 Given an array `nums` containing `n` distinct numbers in the range `[0, n]`, return *the only number in the range that is missing from the array.*
 
@@ -607,10 +574,7 @@ Output: 8
 Explanation: n = 9 since there are 9 numbers, so all numbers are in the range [0,9]. 8 is the missing number in the range since it does not appear in nums.
 ```
 
-</aside>
-
-<aside>
-💡 **Question 4**
+### Question 4
 
 Given an array of integers `nums` containing `n + 1` integers where each integer is in the range `[1, n]` inclusive.
 
@@ -633,10 +597,7 @@ Input: nums = [3,1,3,4,2]
 Output: 3
 ```
 
-</aside>
-
-<aside>
-💡 **Question 5**
+### Question 5
 
 Given two integer arrays `nums1` and `nums2`, return *an array of their intersection*. Each element in the result must be **unique** and you may return the result in **any order**.
 
@@ -656,10 +617,7 @@ Output: [9,4]
 Explanation: [4,9] is also accepted.
 ```
 
-</aside>
-
-<aside>
-💡 **Question 6**
+### Question 6
 
 Suppose an array of length `n` sorted in ascending order is **rotated** between `1` and `n` times. For example, the array `nums = [0,1,2,4,5,6,7]` might become:
 
@@ -698,10 +656,7 @@ Output: 11
 Explanation: The original array was [11,13,15,17] and it was rotated 4 times.
 ```
 
-</aside>
-
-<aside>
-💡 **Question 7**
+### Question 7
 
 Given an array of integers `nums` sorted in non-decreasing order, find the starting and ending position of a given `target` value.
 
@@ -732,10 +687,7 @@ Input: nums = [], target = 0
 Output: [-1,-1]
 ```
 
-</aside>
-
-<aside>
-💡 **Question 8**
+### Question 8
 
 Given two integer arrays `nums1` and `nums2`, return *an array of their intersection*. Each element in the result must appear as many times as it shows in both arrays and you may return the result in **any order**.
 
@@ -754,5 +706,3 @@ Input: nums1 = [4,9,5], nums2 = [9,4,9,8,4]
 Output: [4,9]
 Explanation: [9,4] is also accepted.
 ```
-
-</aside>

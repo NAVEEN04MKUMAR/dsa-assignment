@@ -1,7 +1,10 @@
-# Assignment Questions 24
+# 09 · Mixed practice: questions (assignment 24)
 
-<aside>
-💡 1. **Roman to Integer**
+Practice problems; no solutions yet.
+
+## Assignment 24
+
+### 1. Roman to Integer
 
 Roman numerals are represented by seven different symbols: `I`, `V`, `X`, `L`, `C`, `D` and `M`.
 
@@ -47,11 +50,8 @@ Explanation: L = 50, V= 5, III = 3.
 - `1 <= s.length <= 15`
 - `s` contains only the characters `('I', 'V', 'X', 'L', 'C', 'D', 'M')`.
 - It is **guaranteed** that `s` is a valid roman numeral in the range `[1, 3999]`.
-****
-</aside>
 
-<aside>
-💡 2. **Longest Substring Without Repeating Characters**
+### 2. Longest Substring Without Repeating Characters
 
 Given a string `s`, find the length of the **longest substring** without repeating characters.
 
@@ -84,10 +84,8 @@ Notice that the answer must be a substring, "pwke" is a subsequence and not a su
 
 - `0 <= s.length <= 50000`
 - `s` consists of English letters, digits, symbols and spaces.
-</aside>
 
-<aside>
-💡 3. **Majority Element**
+### 3. Majority Element
 
 Given an array `nums` of size `n`, return *the majority element*.
 
@@ -112,10 +110,8 @@ Output: 2
 - `n == nums.length`
 - `1 <= n <= 5 * 10^4`
 - `-10^9 <= nums[i] <= 10^9`
-</aside>
 
-<aside>
-💡 4. **Group Anagram**
+### 4. Group Anagram
 
 Given an array of strings `strs`, group **the anagrams** together. You can return the answer in **any order**.
 
@@ -147,10 +143,8 @@ Output: [["a"]]
 - `1 <= strs.length <= 10000`
 - `0 <= strs[i].length <= 100`
 - `strs[i]` consists of lowercase English letters.
-</aside>
 
-<aside>
-💡 5. **Ugly Numbers**
+### 5. Ugly Numbers
 
 An **ugly number** is a positive integer whose prime factors are limited to `2`, `3`, and `5`.
 
@@ -175,10 +169,8 @@ Explanation: 1 has no prime factors, therefore all of its prime factors are limi
 **Constraints:**
 
 - `1 <= n <= 1690`
-</aside>
 
-<aside>
-💡 6. **Top K Frequent Words**
+### 6. Top K Frequent Words
 
 Given an array of strings `words` and an integer `k`, return *the* `k` *most frequent strings*.
 
@@ -207,10 +199,8 @@ Explanation: "the", "is", "sunny" and "day" are the four most frequent words, wi
 - `1 <= words[i].length <= 10`
 - `words[i]` consists of lowercase English letters.
 - `k` is in the range `[1, The number of **unique** words[i]]`
-</aside>
 
-<aside>
-💡 7. **Sliding Window Maximum**
+### 7. Sliding Window Maximum
 
 You are given an array of integers `nums`, there is a sliding window of size `k` which is moving from the very left of the array to the very right. You can only see the `k` numbers in the window. Each time the sliding window moves right by one position.
 
@@ -244,10 +234,8 @@ Output: [1]
 - `1 <= nums.length <= 100000`
 - -`10000 <= nums[i] <= 10000`
 - `1 <= k <= nums.length`
-</aside>
 
-<aside>
-💡 8. **Find K Closest Elements**
+### 8. Find K Closest Elements
 
 Given a **sorted** integer array `arr`, two integers `k` and `x`, return the `k` closest integers to `x` in the array. The result should also be sorted in ascending order.
 
@@ -276,5 +264,3 @@ Output: [1,2,3,4]
 - `1 <= arr.length <= 10000`
 - `arr` is sorted in **ascending** order.
 - -`10000 <= arr[i], x <= 10000`
-
-</aside>
