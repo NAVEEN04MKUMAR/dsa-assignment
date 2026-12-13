@@ -1,0 +1,14 @@
+{
+  "name": "dsa-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Data structures and algorithms practice in JavaScript (and some Java): topic-wise assignments, Striver's SDE Sheet progress and interview notes.",
+  "scripts": {
+    "check": "node scripts/check-all.js",
+    "check:js": "node scripts/check-all.js --js-only"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
