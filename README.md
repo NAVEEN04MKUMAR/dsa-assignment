@@ -16,6 +16,50 @@ This is a study and reference repo. Every solution is a plain JavaScript functio
 
 Problem statements live next to the code as Markdown (`questions.md`), with solved questions marked. No external dependencies are needed.
 
+## Quick start (clone and run)
+
+**Prerequisites:** [Node.js](https://nodejs.org/) 18 or newer (`package.json` sets `"engines": { "node": ">=18" }`).
+For the Java files, a JDK 17 or newer ([Eclipse Temurin](https://adoptium.net/)). There are no npm dependencies,
+so **no `npm install` is needed**.
+
+```bash
+git clone https://github.com/NAVEEN04MKUMAR/dsa-assignment.git
+cd dsa-assignment
+npm run check
+```
+
+`npm run check` syntax-checks and runs every JavaScript solution, then compiles and runs every Java file
+(one `PASS` line per file, plus one per Java compile); it ends with `All checks passed.` Without a JDK the Java part prints
+`SKIP  Java (javac not found)`; use `npm run check:js` to run only the JavaScript.
+
+Run a single solution file with Node (the demo at the bottom prints each call and its answer):
+
+```bash
+node topics/01-arrays/solutions.js          # e.g. "searchInsert([1,3,5,6], 5) -> 2"
+node striver-sde-sheet/day-20-binary-search-tree.js
+```
+
+Run a Java file, either directly from source (JDK 11+ single-file launch) or compiled into `out/` (git-ignored):
+
+```bash
+java striver-sde-sheet/day-15-strings/LongestPalindromicSubstring.java
+
+javac -d out striver-sde-sheet/day-15-strings/ReverseWordsStack.java
+java -cp out ReverseWordsStack              # "After:  you are how"
+```
+
+These commands are the same in bash and Windows PowerShell. The Java files have no `package` line, so the class
+name alone is enough after `-cp out`.
+
+**Troubleshooting**
+
+- `npm run check` reports `FAIL  <file>` with an error below it: that file throws or has a syntax error;
+  run it alone with `node <file>` to see the full stack trace.
+- `SKIP  Java (javac not found)`: install a JDK and make sure `javac` is on your `PATH` (`javac -version`).
+- `Could not find or load main class`: compile into `out/` first and run from the repo root.
+
+For full details see [Getting started](#getting-started).
+
 ## Progress
 
 ### Topic assignments ([`topics/`](topics))
@@ -114,6 +158,29 @@ When I wrote more than one approach, each is kept as a separate function (for ex
 ## Credits
 
 Many SDE-sheet solutions follow the explanations on [takeUforward](https://takeuforward.org/) (Striver). `searchInsert` is adapted from GeeksforGeeks; its comment keeps the credit. Problem statements come from the course assignments and LeetCode / GeeksforGeeks.
+
+## Optimization ideas
+
+**Testing**
+- `npm run check` only proves that each file runs without throwing; the expected answers live in `// comments` next to
+  the demo calls. Turning those comments into assertions with the built-in `node:test` + `node:assert` (no install
+  needed) would catch wrong answers too: for example `topics/01-arrays/solutions.test.js` importing the exported
+  functions, run by an `npm test` script (`node --test`).
+- Add edge cases each solution claims to handle (empty array, single element, duplicates, negative numbers,
+  `null` list/tree heads) and, where there are brute/better/optimal versions, a test that all versions agree on
+  random inputs.
+- For the Java files, a few JUnit 5 tests (or `assert` statements run with `java -ea`) for the Day 15 string problems.
+
+**Automation**
+- Add a GitHub Actions workflow that runs `npm run check` (and `npm test`) on Node 18/20/22 with `actions/setup-java`
+  for the Java part, so a broken solution is caught on push.
+- Add ESLint (flat config, `eslint:recommended`) to flag unused variables and accidental globals in the solution files.
+
+**Learning aids**
+- Generate a per-topic complexity table (problem, approach, time, space) from the existing `/** ... */` comments (each states "Time O(..), Space O(..)"),
+  so the README shows all complexities in one place.
+- Publish the notes and question files as a small GitHub Pages site (plain Markdown with the default theme, or
+  MkDocs) with search across `notes/` and `questions.md`.
 
 ## Next steps
 
